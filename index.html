@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="modal_overlay hidden">
+      <div class="modal">
+        <button class="btn_close_modal">×</button>
+        <div>
+          <h2 class="modal_title">
+            Open your bank account in just
+            <span class="highlited"
+              ><span class="inner-text">5 minutes</span></span
+            >
+          </h2>
+        </div>
+        <form action="">
+          <div>
+            <label>First Name</label>
+            <input type="text" name="" id="" />
+          </div>
+          <div>
+            <label>Last Name</label>
+            <input type="text" name="" id="" />
+          </div>
+          <div>
+            <label>Email Address</label>
+            <input type="text" name="" id="" />
+          </div>
+        </form>
+        <div>
+          <button class="modal_btn">Next step &rarr;</button>
+        </div>
+      </div>
+    </div>
+
+    <header class="header">
+      <nav class="header_nav">
+        <img class="logo" src="images/logo.png" alt="logo" />
+        <div class="link_container">
+          <a class="nav_link" href="section_1">Features</a>
+          <a class="nav_link" href="section_2">Operations</a>
+          <a class="nav_link" href="section_3">Testimonials</a>
+          <a id="open_account" class="btn_open_acc nav_link" href="#"
+            >Open account</a
+          >
+        </div>
+      </nav>
+      <div class="header_title">
+        <div>
+          <h1>
+            When
+            <span class="highlited"
+              ><span class="inner-text">banking</span></span
+            >
+            meets
+            <br />
+            <span class="highlited"
+              ><span class="inner-text">minimalist</span></span
+            >
+          </h1>
+          <h3>A simpler banking experience for a simpler life.</h3>
+          <button class="btn_learn_more">learn more ↓</button>
+        </div>
+        <div>
+          <img src="images/hero.png" alt="hero" />
+        </div>
+      </div>
+    </header>
+
+    <section class="section section_1">
+      <div class="section_header">
+        <h3>FEATURES</h3>
+        <h1>Everything you need in a modern bank and more.</h1>
+      </div>
+      <div class="section_inf">
+        <div>
+          <img
+            class="features_img blur"
+            src="images/digital-lazy.jpg"
+            data-src="images/digital.jpg"
+            alt=""
+          />
+        </div>
+        <div class="section_inf1">
+          <div class="circle"></div>
+          <div>
+            <h3>100% digital bank</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde
+              alias sint quos? Accusantium a fugiat porro reiciendis saepe
+              quibusdam debitis ducimus.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="section_inf">
+        <div class="section_inf2">
+          <div class="circle"></div>
+          <div>
+            <h3>Wath your money grow</h3>
+            <p>
+              Nesciunt quos autem dolorum voluptates cum dolores dicta fuga
+              inventore ab? Nulla incidunt eius numquam sequi iste pariatur
+              quibusdam!
+            </p>
+          </div>
+        </div>
+        <img
+          class="features_img blur"
+          src="images/grow-lazy.jpg"
+          data-src="images/grow.jpg"
+          alt=""
+        />
+      </div>
+      <div class="section_inf">
+        <img
+          class="features_img blur"
+          src="images/card-lazy.jpg"
+          data-src="images/card.jpg"
+          alt=""
+        />
+        <div class="section_inf1">
+          <div class="circle"></div>
+          <div>
+            <h3>Free debit card included</h3>
+            <p class="p_right">
+              Quasi, fugit in cumque cupiditate reprehenderit debitis animi enim
+              eveniet consequatur odit quam quos possimus assumenda dicta fuga
+              inventore ab.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section_2">
+      <div class="section_header">
+        <h3>OPERATIONS</h3>
+        <h1>Everything as simple as possible, but no simpler.</h1>
+      </div>
+      <div class="features_buttons_container">
+        <button class="btn_transfers btnFeature btn_active" data-currentBtn="0">
+          <span>01</span> Instant Transfers
+        </button>
+        <button class="btn_loans btnFeature" data-currentBtn="1">
+          <span>02</span> Instant Loans
+        </button>
+        <button class="btn_closing btnFeature" data-currentBtn="2">
+          <span>03</span> Instant Closing
+        </button>
+      </div>
+      <div class="features_info">
+        <div class="feature" data-currentFeature="0">
+          <div class="circle circle_transfers"></div>
+          <div>
+            <h3>Tranfser money to anyone, instantly! No fees, no BS.</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+          </div>
+        </div>
+        <div class="feature feature_hide" data-currentFeature="1">
+          <div class="circle circle_loans"></div>
+          <div>
+            <h3>
+              Buy a home or make your dreams come true, with instant loans.
+            </h3>
+            <p>
+              Duis aute irure dolor in reprehenderit in voluptate velit esse
+              cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+              cupidatat non proident, sunt in culpa qui officia deserunt mollit
+              anim id est laborum.
+            </p>
+          </div>
+        </div>
+        <div class="feature feature_hide" data-currentFeature="2">
+          <div class="circle circle_closing"></div>
+          <div>
+            <h3>
+              No longer need your account? No problem! Close it instantly.
+            </h3>
+            <p>
+              Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+              officia deserunt mollit anim id est laborum. Ut enim ad minim
+              veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+              ex ea commodo consequat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section_3">
+      <div class="section_header">
+        <h3>NOT SURE YET?</h3>
+        <h1>Millions of Bankists are already making their lifes simpler.</h1>
+      </div>
+
+      <div class="sliders_container">
+        <div class="slide_container" data-slide="0">
+          <div class="slide">
+            <h5 class="testimonial_header">Best financial decision ever!</h5>
+            <blockquote>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Accusantium quas quisquam non? Quas voluptate nulla minima
+              deleniti optio ullam nesciunt, numquam corporis et asperiores
+              laboriosam sunt, praesentium suscipit blanditiis. Necessitatibus
+              id alias reiciendis, perferendis facere pariatur dolore veniam
+              autem esse non voluptatem saepe provident nihil molestiae.
+            </blockquote>
+            <div class="user_testimonial">
+              <img src="images/user-1.jpg" alt="" />
+              <div class="user_inf">
+                <h5 class="name">Arav Lynn</h5>
+                <h6 class="location">San Francisco, USA</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide_container" data-slide="1">
+          <div class="slide">
+            <h5 class="testimonial_header">
+              The last step to becoming a complete minimalist
+            </h5>
+            <blockquote>
+              Quisquam itaque deserunt ullam, quia ea repellendus provident,
+              ducimus neque ipsam modi voluptatibus doloremque, corrupti
+              laborum. Incidunt numquam perferendis veritatis neque repellendus.
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Illo
+              deserunt exercitationem deleniti.
+            </blockquote>
+            <div class="user_testimonial">
+              <img src="images/user-2.jpg" alt="" />
+              <div class="user_inf">
+                <h5 class="name">Miyah Miles</h5>
+                <h6 class="location">London, UK</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide_container" data-slide="2">
+          <div class="slide">
+            <h5 class="testimonial_header">
+              Finally free from old-school banks
+            </h5>
+            <blockquote>
+              Debitis, nihil sit minus suscipit magni aperiam vel tenetur
+              incidunt commodi architecto numquam omnis nulla autem,
+              necessitatibus blanditiis modi similique quidem. Odio aliquam
+              culpa dicta beatae quod maiores ipsa minus consequatur error sunt,
+              deleniti saepe aliquid quos inventore sequi. Necessitatibus id
+              alias reiciendis, perferendis facere.
+            </blockquote>
+            <div class="user_testimonial">
+              <img src="images/user-3.jpg" alt="" />
+              <div class="user_inf">
+                <h5 class="name">Francisco Gomes</h5>
+                <h6 class="location">Lisbon, Portugal</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="btn_slider btn_arr_left">&larr;</button>
+        <button class="btn_slider btn_arr_right">&rarr;</button>
+      </div>
+      <div class="dots_container"></div>
+    </section>
+
+    <section class="section section_4">
+      <div class="cta_call">
+        <h1>
+          The best day to join Bankist was one year ago. The second best is
+          today!
+        </h1>
+        <button class="btn_open_acc">Open your free account today!</button>
+      </div>
+    </section>
+
+    <footer>
+      <nav class="a_links">
+        <a href="#">About</a>
+        <a href="#">Pricing</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact Us</a>
+      </nav>
+      <div><img class="footer_icon" src="images/icon.png" alt="" /></div>
+      <div class="copyright">
+        <p>
+          © Copyright by <span class="copyright_name">Georgi Kartelov</span>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
